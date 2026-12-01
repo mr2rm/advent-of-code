@@ -1,6 +1,14 @@
 # Compiled class file
 *.class
 
+# IntelliJ IDEA project files and compiler output
+.idea/
+*.iml
+/out/
+
+# macOS metadata
+.DS_Store
+
 # Log file
 *.log
 logs
